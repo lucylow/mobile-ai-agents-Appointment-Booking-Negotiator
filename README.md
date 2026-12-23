@@ -1,12 +1,3 @@
-# mobile-ai-agents-Appointment-Booking-Negotiator
-
-![](https://github.com/lucylow/mobile-ai-agents-Appointment-Booking-Negotiator/blob/main/hh.png?raw=true)
-
-![](https://github.com/lucylow/mobile-ai-agents-Appointment-Booking-Negotiator/blob/main/r.png?raw=true)
-
-![](https://github.com/lucylow/mobile-ai-agents-Appointment-Booking-Negotiator/blob/main/s.png?raw=true)
-
- 
 # 📅 Appointment Booking Negotiator
 ### A Multi-Agent AI System for Intelligent Appointment Discovery, Scheduling, Negotiation & Management
 
@@ -17,6 +8,14 @@
 An intelligent mobile platform that uses coordinated AI agents to discover availability, negotiate appointment times, manage scheduling conflicts, coordinate rescheduling, and deliver personalized appointment preparation guidance.
 
 </p>
+
+![](https://github.com/lucylow/mobile-ai-agents-Appointment-Booking-Negotiator/blob/main/hh.png?raw=true)
+
+![](https://github.com/lucylow/mobile-ai-agents-Appointment-Booking-Negotiator/blob/main/r.png?raw=true)
+
+![](https://github.com/lucylow/mobile-ai-agents-Appointment-Booking-Negotiator/blob/main/s.png?raw=true)
+
+ 
 
 ---
 
